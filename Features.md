@@ -5,3 +5,10 @@
 - what functions do we need
 
 ### Reporting faults
+- need to discuss program structure with other flight groups to determine
+- if flight command & telem is the parent, can raise signals
+  - enumerate signals as offset from SIGRTMIN(which is probly ~36)
+    -SIGRTMIN is 32 on linux, 3 signals reserved (usually)
+  - need to ensure signal count < SIGRTMAX(64 on linux)
+  - leaves us with ~28 signals to work with
+  - note <posix> or superset <os> library can be used in python for this functionality
