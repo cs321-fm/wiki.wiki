@@ -1,4 +1,4 @@
-
+My favorite search engine is [Duck Duck Go](https://duckduckgo.com).
 [https://github.com/cs321-fm/wiki/wiki/Faults](Faults for each module)
 - how to manage these faults?
 - do these need to be reported? What is reported?
