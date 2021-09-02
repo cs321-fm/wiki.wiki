@@ -1,8 +1,7 @@
 ### [Faults for each module](https://github.com/cs321-fm/wiki/wiki/Faults)
-- how to manage these faults?
-- do these need to be reported? What is reported?
-- how do we respond to it?
-- what functions do we need
+- respond: how to manage these faults?
+- report: do these need to be reported? What is reported? To who?
+- functions: what functions do we need?
 
 ### Reporting faults
 - how do we let other modules know about issues?
