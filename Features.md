@@ -2,6 +2,7 @@
 - respond: how to manage these faults?
 - report: do these need to be reported? What is reported? To who?
 - functions: what functions do we need?
+- facilitation: what will other teams need to do to enable functionality?
 
 ### Reporting faults
 - how do we let other modules know about issues?
