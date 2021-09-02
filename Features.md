@@ -5,6 +5,8 @@
 - what functions do we need
 
 ### Reporting faults
+- how do we let other modules know about issues?
+- what information need to be send with each report?
 - need to discuss program structure with other flight groups to determine
 - if flight command & telem is the parent, can raise signals
   - enumerate signals as offset from SIGRTMIN(which is probly ~36)
