@@ -29,7 +29,9 @@
   - facilitation:
     - command will determine significance of power loss 
       - ex. missed communications(send/recieve)
+
 <br><br><br>
+
 #####T _Template_
 - fault name
   - recovery:
