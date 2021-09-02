@@ -1,5 +1,6 @@
 ## Sensor Collection
 - invalid data
+  - detection: read data as it's written, checking validity
   - recovery: correcting -> replace data with error indicator?
     - ex. constant value which will always represent an error
   - reporting: let the sensor module know a sensor recorded bad data
@@ -16,6 +17,7 @@
 ## Machine Learning
 ## Flight Command & Telemetry
 - communication loss
+  - detection: send pings to base station, check is response exceeds timeout
   - recovery:
   - reporting:
   - functions: 
@@ -34,6 +36,7 @@
 
 ##### _Template_
 - fault name
+  - detection:
   - recovery:
   - reporting:
   - functions:
