@@ -27,7 +27,8 @@
   - functions:
   - facilitation:
 
-###Template
+
+### Template
 - fault name
   - recovery:
   - reporting:
