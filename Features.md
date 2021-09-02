@@ -11,4 +11,4 @@
     - SIGRTMIN is 32 on linux, 3 signals reserved (usually)
   - need to ensure signal count < SIGRTMAX(64 on linux)
   - leaves us with ~28 signals to work with
-  - note <posix> or superset <os> library can be used in python for this functionality
+  - note **posix** or superset **os** library can be used in python for this functionality
