@@ -32,7 +32,7 @@
 
 <br><br><br>
 
-#####T _Template_
+##### _Template_
 - fault name
   - recovery:
   - reporting:
