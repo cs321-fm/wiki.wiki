@@ -18,17 +18,19 @@
 - communication loss
   - recovery:
   - reporting:
-  - functions:
+  - functions: 
   - facilitation:
 ## Unsorted
 - power loss (effects all modules)
-  - recovery:
-  - reporting:
-  - functions:
+  - recovery: external, hardware should boot when power is regained
+    - store timestamp in NVM of last instance with power
+  - reporting: command should be made aware on fault module start
+  - functions: 
   - facilitation:
-
-
-#### _Template_
+    - command will determine significance of power loss 
+      - ex. missed communications(send/recieve)
+<br><br><br>
+#####T _Template_
 - fault name
   - recovery:
   - reporting:
