@@ -16,5 +16,20 @@
 ## Machine Learning
 ## Flight Command & Telemetry
 - communication loss
+  - recovery:
+  - reporting:
+  - functions:
+  - facilitation:
 ## Unsorted
 - power loss (effects all modules)
+  - recovery:
+  - reporting:
+  - functions:
+  - facilitation:
+
+###Template
+- fault name
+  - recovery:
+  - reporting:
+  - functions:
+  - facilitation:
