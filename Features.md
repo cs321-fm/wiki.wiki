@@ -1,4 +1,4 @@
-Working list of features:
+# Working list of features:
 
 - faults for each module
 - how to manage these faults?
@@ -6,4 +6,4 @@ Working list of features:
 - how do we respond to it?
 - what functions do we need
 
-reporting faults
+# reporting faults
