@@ -1,5 +1,5 @@
 Welcome to the CS31 Fault Management Wiki!
 
-## Pages:
+## Pages
 - [Features](https://github.com/cs321-fm/wiki/wiki/Features)
   - [Faults](https://github.com/cs321-fm/wiki/wiki/Faults)
