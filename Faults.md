@@ -9,6 +9,10 @@
     - report_data(Data) #report that this piece of data is invalid
     - correct_data(Data) #"correct" this data
   - facilitation: 
+    - sensors: data must be accessible somehow
+      - write to file for each sensor?
+        - very easy to read lines of data from file
+        - can never have data loss due to power loss, stored in NVM
 ## Machine Learning
 ## Flight Command & Telemetry
 - communication loss
