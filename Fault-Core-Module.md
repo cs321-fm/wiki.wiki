@@ -5,7 +5,7 @@
   - It manages these plugins, capturing their error code, reporting the issue, and restarting them on failure
   - Plugins are spawned using a command line argument
     - Module may specify additional arguments to use based on previous failure to alter startup state
-  - Any number of plugins may be spawned at a time
+  - Any number of plugins may be managed at a time
 
 ### core.py
 - __init__ - initializes core, starting logger and registering all plugins
