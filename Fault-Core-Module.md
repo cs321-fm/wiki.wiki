@@ -30,5 +30,5 @@
 
 ### plugins_loader.py
 - load_plugins
- - load plugin data from plugins.json or file specified with command line argument 'plugin-path'
- - returns a list with this plugin data to be loaded by FaultCore
+  - load plugin data from plugins.json or file specified with command line argument 'plugin-path'
+  - returns a list with this plugin data, which can be loaded by FaultCore
