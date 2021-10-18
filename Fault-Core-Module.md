@@ -28,7 +28,7 @@
 - async int start - start/run this plugin as specified program and arguments, returns PID of existing or started process, -1 on failure to run
 - async stop - stop this plugin
 
-## plugins_loader.py
+### plugins_loader.py
 - load_plugins
  - load plugin data from plugins.json or file specified with command line argument 'plugin-path'
  - returns a list with this plugin data to be loaded by FaultCore
