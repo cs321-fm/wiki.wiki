@@ -6,6 +6,8 @@
   - Plugins are spawned using a command line argument
     - Module may specify additional arguments to use based on previous failure to alter startup state
   - Any number of plugins may be managed at a time
+  - State of plugins is logged to file (default /.state/state_log.json)
+    - This is used to recover the system state if the fault core crashes
 
 ### core.py
 - __init__ - initializes core, starting logger and registering all plugins
