@@ -16,6 +16,10 @@
 - async run_plugin - start a plugin, wait till it crashes, and then report the crash
 - async start - starts all registered plugins
 - stop - shutdown the core, stopping all running plugins
+- program state:
+  - log_state - saves a json file with info on the plugins including which ones are currently running
+  - clear_logs - deletes any files saved by 'log_state()' (for when program closes normally)
+  - get_log - Returns a dict obtained from opening the last json log file created by log_state(), returns None if no logs exist
 
 ### plugin.py
 - __init__ - initialize plugin, starting logger
